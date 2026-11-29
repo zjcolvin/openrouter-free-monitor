@@ -5192,5 +5192,19 @@
     "model_name": "Google: Gemma 3 27B",
     "status": "Price Drop",
     "note": "Blended Price dropped from $0.17 to $0.10 (省 42%)"
+  },
+  {
+    "timestamp": "2026-11-29 00:52:56 UTC",
+    "model_id": "nvidia/nemotron-3-ultra-550b-a55b",
+    "model_name": "NVIDIA: Nemotron 3 Ultra",
+    "status": "Price Drop",
+    "note": "Blended Price dropped from $0.93 to $0.91 (省 1%)"
+  },
+  {
+    "timestamp": "2026-11-29 00:52:56 UTC",
+    "model_id": "deepseek/deepseek-r1-0528",
+    "model_name": "DeepSeek: R1 0528",
+    "status": "Price Drop",
+    "note": "Blended Price dropped from $1.00 to $0.92 (省 8%)"
   }
 ]
