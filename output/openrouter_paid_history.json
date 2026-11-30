@@ -5206,5 +5206,26 @@
     "model_name": "DeepSeek: R1 0528",
     "status": "Price Drop",
     "note": "Blended Price dropped from $1.00 to $0.92 (省 8%)"
+  },
+  {
+    "timestamp": "2026-11-30 01:41:15 UTC",
+    "model_id": "z-ai/glm-5.3-flash",
+    "model_name": "Z.ai: GLM 5.3 Flash",
+    "status": "Price Drop",
+    "note": "Blended Price dropped from $0.24 to $0.16 (省 31%)"
+  },
+  {
+    "timestamp": "2026-11-30 01:41:15 UTC",
+    "model_id": "~z-ai/glm-latest",
+    "model_name": "Z.ai: GLM Latest",
+    "status": "Price Drop",
+    "note": "Blended Price dropped from $0.40 to $0.38 (省 5%)"
+  },
+  {
+    "timestamp": "2026-11-30 01:41:15 UTC",
+    "model_id": "z-ai/glm-4.7",
+    "model_name": "Z.ai: GLM 4.7",
+    "status": "Price Drop",
+    "note": "Blended Price dropped from $1.00 to $0.74 (省 26%)"
   }
 ]
