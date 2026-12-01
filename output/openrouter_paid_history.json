@@ -5227,5 +5227,47 @@
     "model_name": "Z.ai: GLM 4.7",
     "status": "Price Drop",
     "note": "Blended Price dropped from $1.00 to $0.74 (省 26%)"
+  },
+  {
+    "timestamp": "2026-12-01 09:07:35 UTC",
+    "model_id": "deepseek/deepseek-v4.1-flash-1017",
+    "model_name": "DeepSeek: DeepSeek V4.1 Flash 1017",
+    "status": "Price Drop",
+    "note": "Blended Price dropped from $0.15 to $0.07 (省 57%)"
+  },
+  {
+    "timestamp": "2026-12-01 09:07:35 UTC",
+    "model_id": "reflection/beam-1.0-501b-a23b",
+    "model_name": "Reflection: Beam 1.0 501B A23B",
+    "status": "Price Drop",
+    "note": "Blended Price dropped from $0.47 to $0.44 (省 8%)"
+  },
+  {
+    "timestamp": "2026-12-01 09:07:35 UTC",
+    "model_id": "~deepseek/deepseek-flash-latest",
+    "model_name": "DeepSeek: DeepSeek Flash Latest",
+    "status": "Price Drop",
+    "note": "Blended Price dropped from $0.15 to $0.07 (省 57%)"
+  },
+  {
+    "timestamp": "2026-12-01 09:07:35 UTC",
+    "model_id": "z-ai/glm-5.3-flash",
+    "model_name": "Z.ai: GLM 5.3 Flash",
+    "status": "Price Drop",
+    "note": "Blended Price dropped from $0.16 to $0.05 (省 71%)"
+  },
+  {
+    "timestamp": "2026-12-01 09:07:35 UTC",
+    "model_id": "deepseek/deepseek-v4-pro-0813",
+    "model_name": "DeepSeek: DeepSeek V4 Pro 0813",
+    "status": "Price Drop",
+    "note": "Blended Price dropped from $1.32 to $1.16 (省 13%)"
+  },
+  {
+    "timestamp": "2026-12-01 09:07:35 UTC",
+    "model_id": "z-ai/glm-5.2",
+    "model_name": "Z.ai: GLM 5.2",
+    "status": "Price Drop",
+    "note": "Blended Price dropped from $1.71 to $1.46 (省 15%)"
   }
 ]
