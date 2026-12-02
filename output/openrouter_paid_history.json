@@ -5269,5 +5269,68 @@
     "model_name": "Z.ai: GLM 5.2",
     "status": "Price Drop",
     "note": "Blended Price dropped from $1.71 to $1.46 (省 15%)"
+  },
+  {
+    "timestamp": "2026-12-02 15:50:08 UTC",
+    "model_id": "xiaomi/mimo-v2.6-flash-mopd",
+    "model_name": "Xiaomi: MiMo-V2.6-Flash-MOPD",
+    "status": "Price Drop",
+    "note": "Blended Price dropped from $0.62 to $0.31 (省 50%)"
+  },
+  {
+    "timestamp": "2026-12-02 15:50:08 UTC",
+    "model_id": "~deepseek/deepseek-pro-latest",
+    "model_name": "DeepSeek: DeepSeek Pro Latest",
+    "status": "Price Drop",
+    "note": "Blended Price dropped from $1.32 to $1.17 (省 11%)"
+  },
+  {
+    "timestamp": "2026-12-02 15:50:08 UTC",
+    "model_id": "deepseek/deepseek-v4.1-flash",
+    "model_name": "DeepSeek: DeepSeek V4.1 Flash",
+    "status": "Price Drop",
+    "note": "Blended Price dropped from $0.18 to $0.16 (省 12%)"
+  },
+  {
+    "timestamp": "2026-12-02 15:50:08 UTC",
+    "model_id": "nvidia/nemotron-3.5-lightning",
+    "model_name": "NVIDIA: Nemotron 3.5 Lightning",
+    "status": "Price Drop",
+    "note": "Blended Price dropped from $0.10 to $0.08 (省 24%)"
+  },
+  {
+    "timestamp": "2026-12-02 15:50:08 UTC",
+    "model_id": "meta/muse-glimmer-30b",
+    "model_name": "Meta: Muse Glimmer 30B",
+    "status": "Price Drop",
+    "note": "Blended Price dropped from $0.52 to $0.46 (省 12%)"
+  },
+  {
+    "timestamp": "2026-12-02 15:50:08 UTC",
+    "model_id": "~deepseek/deepseek-v4-flash-latest",
+    "model_name": "DeepSeek: DeepSeek V4 Flash Latest",
+    "status": "Price Drop",
+    "note": "Blended Price dropped from $0.10 to $0.07 (省 33%)"
+  },
+  {
+    "timestamp": "2026-12-02 15:50:08 UTC",
+    "model_id": "qwen/qwen3.6-27b",
+    "model_name": "Qwen: Qwen3.6 27B",
+    "status": "Price Drop",
+    "note": "Blended Price dropped from $1.04 to $0.69 (省 34%)"
+  },
+  {
+    "timestamp": "2026-12-02 15:50:08 UTC",
+    "model_id": "deepseek/deepseek-v4-pro",
+    "model_name": "DeepSeek: DeepSeek V4 Pro 0423",
+    "status": "Price Drop",
+    "note": "Blended Price dropped from $1.04 to $0.99 (省 5%)"
+  },
+  {
+    "timestamp": "2026-12-02 15:50:08 UTC",
+    "model_id": "openai/gpt-oss-120b",
+    "model_name": "OpenAI: gpt-oss-120b",
+    "status": "Price Drop",
+    "note": "Blended Price dropped from $0.10 to $0.07 (省 31%)"
   }
 ]
