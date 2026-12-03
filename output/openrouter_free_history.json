@@ -886,5 +886,45 @@
     "provider": "particle-ai",
     "status": "Pending Removal",
     "note": "今日未出現；依規則需連續 2 次缺失才標記 Removed"
+  },
+  {
+    "timestamp": "2026-12-03 20:02:24 UTC",
+    "model_id": "particle-ai/particle-1:free",
+    "model_name": "Particle AI: Particle-1 (free)",
+    "provider": "particle-ai",
+    "status": "New",
+    "note": "首次出現在免費清單"
+  },
+  {
+    "timestamp": "2026-12-03 20:02:24 UTC",
+    "model_id": "~recursive/flint-latest:free",
+    "model_name": "Recursive: Flint Latest (free)",
+    "provider": "~recursive",
+    "status": "New",
+    "note": "首次出現在免費清單"
+  },
+  {
+    "timestamp": "2026-12-03 20:02:24 UTC",
+    "model_id": "recursive/flint-v1.1:free",
+    "model_name": "Recursive: Flint 1.1 (free)",
+    "provider": "recursive",
+    "status": "Upgraded",
+    "note": "由 recursive/flint-v1.0:free 升級"
+  },
+  {
+    "timestamp": "2026-12-03 20:02:24 UTC",
+    "model_id": "recursive/flint-v1.0:free",
+    "model_name": "Recursive: Flint (free)",
+    "provider": "recursive",
+    "status": "Upgraded",
+    "note": "升級為 recursive/flint-v1.1:free"
+  },
+  {
+    "timestamp": "2026-12-03 20:02:24 UTC",
+    "model_id": "google/gemma-4-31b-it:free",
+    "model_name": "Google: Gemma 4 31B (free)",
+    "provider": "google",
+    "status": "Moved",
+    "note": "仍免費，但已不在主 free 榜"
   }
 ]
