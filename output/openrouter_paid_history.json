@@ -5388,5 +5388,40 @@
     "model_name": "MoonshotAI: Kimi K2.5",
     "status": "Price Drop",
     "note": "Blended Price dropped from $1.20 to $1.00 (省 17%)"
+  },
+  {
+    "timestamp": "2026-12-05 02:08:08 UTC",
+    "model_id": "deepseek/deepseek-v4-flash-0731",
+    "model_name": "DeepSeek: DeepSeek V4 Flash 0731",
+    "status": "Price Drop",
+    "note": "Blended Price dropped from $0.15 to $0.10 (省 34%)"
+  },
+  {
+    "timestamp": "2026-12-05 02:08:08 UTC",
+    "model_id": "moonshotai/kimi-k3",
+    "model_name": "MoonshotAI: Kimi K3",
+    "status": "Price Drop",
+    "note": "Blended Price dropped from $4.14 to $4.12 (省 1%)"
+  },
+  {
+    "timestamp": "2026-12-05 02:08:08 UTC",
+    "model_id": "deepseek/deepseek-v4-pro",
+    "model_name": "DeepSeek: DeepSeek V4 Pro 0423",
+    "status": "Price Drop",
+    "note": "Blended Price dropped from $0.90 to $0.81 (省 10%)"
+  },
+  {
+    "timestamp": "2026-12-05 02:08:08 UTC",
+    "model_id": "google/gemma-4-26b-a4b-it",
+    "model_name": "Google: Gemma 4 26B A4B ",
+    "status": "Price Drop",
+    "note": "Blended Price dropped from $0.12 to $0.11 (省 12%)"
+  },
+  {
+    "timestamp": "2026-12-05 02:08:08 UTC",
+    "model_id": "gryphe/mythomax-l2-13b",
+    "model_name": "MythoMax 13B",
+    "status": "Price Drop",
+    "note": "Blended Price dropped from $0.35 to $0.09 (省 75%)"
   }
 ]
