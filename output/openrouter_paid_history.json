@@ -5423,5 +5423,33 @@
     "model_name": "MythoMax 13B",
     "status": "Price Drop",
     "note": "Blended Price dropped from $0.35 to $0.09 (省 75%)"
+  },
+  {
+    "timestamp": "2026-12-06 01:19:28 UTC",
+    "model_id": "moonshotai/kimi-k3.1-pro",
+    "model_name": "MoonshotAI: Kimi K3.1 Pro",
+    "status": "Price Drop",
+    "note": "Blended Price dropped from $2.39 to $2.21 (省 7%)"
+  },
+  {
+    "timestamp": "2026-12-06 01:19:28 UTC",
+    "model_id": "deepseek/deepseek-v4-flash-0731",
+    "model_name": "DeepSeek: DeepSeek V4 Flash 0731",
+    "status": "Price Drop",
+    "note": "Blended Price dropped from $0.10 to $0.09 (省 12%)"
+  },
+  {
+    "timestamp": "2026-12-06 01:19:28 UTC",
+    "model_id": "qwen/qwen3.6-35b-a3b",
+    "model_name": "Qwen: Qwen3.6 35B A3B",
+    "status": "Price Drop",
+    "note": "Blended Price dropped from $0.31 to $0.28 (省 8%)"
+  },
+  {
+    "timestamp": "2026-12-06 01:19:28 UTC",
+    "model_id": "openai/gpt-oss-20b",
+    "model_name": "OpenAI: gpt-oss-20b",
+    "status": "Price Drop",
+    "note": "Blended Price dropped from $0.22 to $0.06 (省 75%)"
   }
 ]
