@@ -5472,5 +5472,33 @@
     "model_name": "Google: Gemma 3 27B",
     "status": "Price Drop",
     "note": "Blended Price dropped from $0.17 to $0.10 (省 42%)"
+  },
+  {
+    "timestamp": "2026-12-08 06:35:07 UTC",
+    "model_id": "thinkingmachines/inkling-2-mini",
+    "model_name": "Thinking Machines: Inkling 2 Mini",
+    "status": "Price Drop",
+    "note": "Blended Price dropped from $0.10 to $0.04 (省 59%)"
+  },
+  {
+    "timestamp": "2026-12-08 06:35:07 UTC",
+    "model_id": "nvidia/nemotron-3-ultra-550b-a55b",
+    "model_name": "NVIDIA: Nemotron 3 Ultra",
+    "status": "Price Drop",
+    "note": "Blended Price dropped from $0.91 to $0.69 (省 25%)"
+  },
+  {
+    "timestamp": "2026-12-08 06:35:07 UTC",
+    "model_id": "google/gemma-4-26b-a4b-it",
+    "model_name": "Google: Gemma 4 26B A4B ",
+    "status": "Price Drop",
+    "note": "Blended Price dropped from $0.11 to $0.07 (省 31%)"
+  },
+  {
+    "timestamp": "2026-12-08 06:35:07 UTC",
+    "model_id": "google/gemma-3-4b-it",
+    "model_name": "Google: Gemma 3 4B",
+    "status": "Price Drop",
+    "note": "Blended Price dropped from $0.06 to $0.04 (省 32%)"
   }
 ]
