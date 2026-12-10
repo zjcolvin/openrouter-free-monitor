@@ -5514,5 +5514,40 @@
     "model_name": "Qwen: Qwen3.7 Plus",
     "status": "Price Drop",
     "note": "Blended Price dropped from $0.56 to $0.39 (省 31%)"
+  },
+  {
+    "timestamp": "2026-12-10 08:38:09 UTC",
+    "model_id": "qwen/qwen4-35b-a3b",
+    "model_name": "Qwen: Qwen4 35B A3B",
+    "status": "Price Drop",
+    "note": "Blended Price dropped from $0.14 to $0.05 (省 60%)"
+  },
+  {
+    "timestamp": "2026-12-10 08:38:09 UTC",
+    "model_id": "nvidia/nemotron-3.5-lightning",
+    "model_name": "NVIDIA: Nemotron 3.5 Lightning",
+    "status": "Price Drop",
+    "note": "Blended Price dropped from $0.08 to $0.04 (省 49%)"
+  },
+  {
+    "timestamp": "2026-12-10 08:38:09 UTC",
+    "model_id": "deepseek/deepseek-v4-flash-0731",
+    "model_name": "DeepSeek: DeepSeek V4 Flash 0731",
+    "status": "Price Drop",
+    "note": "Blended Price dropped from $0.10 to $0.09 (省 12%)"
+  },
+  {
+    "timestamp": "2026-12-10 08:38:09 UTC",
+    "model_id": "nvidia/nemotron-3-ultra-550b-a55b",
+    "model_name": "NVIDIA: Nemotron 3 Ultra",
+    "status": "Price Drop",
+    "note": "Blended Price dropped from $1.05 to $0.52 (省 50%)"
+  },
+  {
+    "timestamp": "2026-12-10 08:38:09 UTC",
+    "model_id": "qwen/qwen3-235b-a22b-2507",
+    "model_name": "Qwen: Qwen3 235B A22B Instruct 2507",
+    "status": "Price Drop",
+    "note": "Blended Price dropped from $0.30 to $0.21 (省 33%)"
   }
 ]
