@@ -5549,5 +5549,54 @@
     "model_name": "Qwen: Qwen3 235B A22B Instruct 2507",
     "status": "Price Drop",
     "note": "Blended Price dropped from $0.30 to $0.21 (省 33%)"
+  },
+  {
+    "timestamp": "2026-12-11 09:54:09 UTC",
+    "model_id": "tencent/hy4",
+    "model_name": "Tencent: Hy4",
+    "status": "Price Drop",
+    "note": "Blended Price dropped from $1.25 to $0.63 (省 50%)"
+  },
+  {
+    "timestamp": "2026-12-11 09:54:09 UTC",
+    "model_id": "~deepseek/deepseek-pro-latest",
+    "model_name": "DeepSeek: DeepSeek Pro Latest",
+    "status": "Price Drop",
+    "note": "Blended Price dropped from $1.32 to $0.82 (省 38%)"
+  },
+  {
+    "timestamp": "2026-12-11 09:54:09 UTC",
+    "model_id": "deepseek/deepseek-v4-pro-0813",
+    "model_name": "DeepSeek: DeepSeek V4 Pro 0813",
+    "status": "Price Drop",
+    "note": "Blended Price dropped from $1.32 to $0.91 (省 31%)"
+  },
+  {
+    "timestamp": "2026-12-11 09:54:09 UTC",
+    "model_id": "deepseek/deepseek-v4-pro",
+    "model_name": "DeepSeek: DeepSeek V4 Pro 0423",
+    "status": "Price Drop",
+    "note": "Blended Price dropped from $1.06 to $1.02 (省 4%)"
+  },
+  {
+    "timestamp": "2026-12-11 09:54:09 UTC",
+    "model_id": "z-ai/glm-5.1",
+    "model_name": "Z.ai: GLM 5.1",
+    "status": "Price Drop",
+    "note": "Blended Price dropped from $2.15 to $1.44 (省 33%)"
+  },
+  {
+    "timestamp": "2026-12-11 09:54:09 UTC",
+    "model_id": "google/gemma-4-26b-a4b-it",
+    "model_name": "Google: Gemma 4 26B A4B ",
+    "status": "Price Drop",
+    "note": "Blended Price dropped from $0.14 to $0.05 (省 59%)"
+  },
+  {
+    "timestamp": "2026-12-11 09:54:09 UTC",
+    "model_id": "qwen/qwen3.5-397b-a17b",
+    "model_name": "Qwen: Qwen3.5 397B A17B",
+    "status": "Price Drop",
+    "note": "Blended Price dropped from $1.27 to $1.09 (省 15%)"
   }
 ]
