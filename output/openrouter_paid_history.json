@@ -5647,5 +5647,40 @@
     "model_name": "Google: Gemma 4 26B A4B  (TEE)",
     "status": "Price Drop",
     "note": "Blended Price dropped from $0.07 to $0.05 (省 26%)"
+  },
+  {
+    "timestamp": "2026-12-13 08:17:03 UTC",
+    "model_id": "qwen/qwen4-35b-a3b:tee",
+    "model_name": "Qwen: Qwen4 35B A3B (TEE)",
+    "status": "Price Drop",
+    "note": "Blended Price dropped from $0.10 to $0.07 (省 36%)"
+  },
+  {
+    "timestamp": "2026-12-13 08:17:03 UTC",
+    "model_id": "amazon/ergo-1.0:tee",
+    "model_name": "Amazon Ergo (TEE)",
+    "status": "Price Drop",
+    "note": "Blended Price dropped from $1.17 to $0.98 (省 17%)"
+  },
+  {
+    "timestamp": "2026-12-13 08:17:03 UTC",
+    "model_id": "moonshotai/kimi-k3",
+    "model_name": "MoonshotAI: Kimi K3",
+    "status": "Price Drop",
+    "note": "Blended Price dropped from $4.12 to $3.00 (省 27%)"
+  },
+  {
+    "timestamp": "2026-12-13 08:17:03 UTC",
+    "model_id": "z-ai/glm-5.2",
+    "model_name": "Z.ai: GLM 5.2",
+    "status": "Price Drop",
+    "note": "Blended Price dropped from $1.46 to $1.07 (省 26%)"
+  },
+  {
+    "timestamp": "2026-12-13 08:17:03 UTC",
+    "model_id": "qwen/qwen3-vl-235b-a22b-instruct",
+    "model_name": "Qwen: Qwen3 VL 235B A22B Instruct",
+    "status": "Price Drop",
+    "note": "Blended Price dropped from $0.63 to $0.37 (省 42%)"
   }
 ]
