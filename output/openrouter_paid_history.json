@@ -5682,5 +5682,40 @@
     "model_name": "Qwen: Qwen3 VL 235B A22B Instruct",
     "status": "Price Drop",
     "note": "Blended Price dropped from $0.63 to $0.37 (省 42%)"
+  },
+  {
+    "timestamp": "2026-12-14 08:47:47 UTC",
+    "model_id": "~moonshotai/kimi-pro-latest",
+    "model_name": "MoonshotAI: Kimi Pro Latest",
+    "status": "Price Drop",
+    "note": "Blended Price dropped from $2.22 to $2.18 (省 2%)"
+  },
+  {
+    "timestamp": "2026-12-14 08:47:47 UTC",
+    "model_id": "moonshotai/kimi-k3.1-pro",
+    "model_name": "MoonshotAI: Kimi K3.1 Pro",
+    "status": "Price Drop",
+    "note": "Blended Price dropped from $2.21 to $2.18 (省 1%)"
+  },
+  {
+    "timestamp": "2026-12-14 08:47:47 UTC",
+    "model_id": "reflection/beam-1.0-501b-a23b",
+    "model_name": "Reflection: Beam 1.0 501B A23B",
+    "status": "Price Drop",
+    "note": "Blended Price dropped from $0.47 to $0.44 (省 8%)"
+  },
+  {
+    "timestamp": "2026-12-14 08:47:47 UTC",
+    "model_id": "nvidia/nemotron-3.5-lightning",
+    "model_name": "NVIDIA: Nemotron 3.5 Lightning",
+    "status": "Price Drop",
+    "note": "Blended Price dropped from $0.08 to $0.04 (省 52%)"
+  },
+  {
+    "timestamp": "2026-12-14 08:47:47 UTC",
+    "model_id": "meta/muse-glimmer-30b",
+    "model_name": "Meta: Muse Glimmer 30B",
+    "status": "Price Drop",
+    "note": "Blended Price dropped from $0.52 to $0.32 (省 39%)"
   }
 ]
