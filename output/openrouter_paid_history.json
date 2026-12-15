@@ -5717,5 +5717,40 @@
     "model_name": "Meta: Muse Glimmer 30B",
     "status": "Price Drop",
     "note": "Blended Price dropped from $0.52 to $0.32 (省 39%)"
+  },
+  {
+    "timestamp": "2026-12-15 14:51:08 UTC",
+    "model_id": "inclusionai/ling-3.1-flash",
+    "model_name": "inclusionAI: Ling 3.1 Flash",
+    "status": "Price Drop",
+    "note": "Blended Price dropped from $0.45 to $0.11 (省 75%)"
+  },
+  {
+    "timestamp": "2026-12-15 14:51:08 UTC",
+    "model_id": "z-ai/glm-5.3-flash",
+    "model_name": "Z.ai: GLM 5.3 Flash",
+    "status": "Price Drop",
+    "note": "Blended Price dropped from $0.12 to $0.08 (省 33%)"
+  },
+  {
+    "timestamp": "2026-12-15 14:51:08 UTC",
+    "model_id": "qwen/qwen3.8-27b",
+    "model_name": "Qwen: Qwen3.8 27B",
+    "status": "Price Drop",
+    "note": "Blended Price dropped from $1.09 to $0.40 (省 63%)"
+  },
+  {
+    "timestamp": "2026-12-15 14:51:08 UTC",
+    "model_id": "~deepseek/deepseek-v4-flash-latest",
+    "model_name": "DeepSeek: DeepSeek V4 Flash Latest",
+    "status": "Price Drop",
+    "note": "Blended Price dropped from $0.10 to $0.09 (省 12%)"
+  },
+  {
+    "timestamp": "2026-12-15 14:51:08 UTC",
+    "model_id": "z-ai/glm-4.7",
+    "model_name": "Z.ai: GLM 4.7",
+    "status": "Price Drop",
+    "note": "Blended Price dropped from $1.00 to $0.74 (省 26%)"
   }
 ]
