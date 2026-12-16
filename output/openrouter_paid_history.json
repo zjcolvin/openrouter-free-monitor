@@ -5752,5 +5752,40 @@
     "model_name": "Z.ai: GLM 4.7",
     "status": "Price Drop",
     "note": "Blended Price dropped from $1.00 to $0.74 (省 26%)"
+  },
+  {
+    "timestamp": "2026-12-16 09:01:05 UTC",
+    "model_id": "deepseek/deepseek-v4.1-flash-1214",
+    "model_name": "DeepSeek: DeepSeek V4.1 Flash 1214",
+    "status": "Price Drop",
+    "note": "Blended Price dropped from $0.15 to $0.13 (省 17%)"
+  },
+  {
+    "timestamp": "2026-12-16 09:01:05 UTC",
+    "model_id": "thinkingmachines/inkling-2-small",
+    "model_name": "Thinking Machines: Inkling 2 Small",
+    "status": "Price Drop",
+    "note": "Blended Price dropped from $0.47 to $0.24 (省 50%)"
+  },
+  {
+    "timestamp": "2026-12-16 09:01:05 UTC",
+    "model_id": "deepseek/deepseek-v4.1-flash-1017",
+    "model_name": "DeepSeek: DeepSeek V4.1 Flash 1017",
+    "status": "Price Drop",
+    "note": "Blended Price dropped from $0.15 to $0.10 (省 37%)"
+  },
+  {
+    "timestamp": "2026-12-16 09:01:05 UTC",
+    "model_id": "~deepseek/deepseek-flash-latest",
+    "model_name": "DeepSeek: DeepSeek Flash Latest",
+    "status": "Price Drop",
+    "note": "Blended Price dropped from $0.15 to $0.13 (省 17%)"
+  },
+  {
+    "timestamp": "2026-12-16 09:01:05 UTC",
+    "model_id": "deepseek/deepseek-chat",
+    "model_name": "DeepSeek: DeepSeek V3",
+    "status": "Price Drop",
+    "note": "Blended Price dropped from $0.46 to $0.45 (省 3%)"
   }
 ]
