@@ -5857,5 +5857,26 @@
     "model_name": "Qwen: Qwen3.5 397B A17B",
     "status": "Price Drop",
     "note": "Blended Price dropped from $1.35 to $1.09 (省 19%)"
+  },
+  {
+    "timestamp": "2026-12-17 23:14:29 UTC",
+    "model_id": "minimax/minimax-m3.1-flash",
+    "model_name": "MiniMax: MiniMax M3.1 Flash",
+    "status": "Price Drop",
+    "note": "Blended Price dropped from $0.26 to $0.13 (省 50%)"
+  },
+  {
+    "timestamp": "2026-12-17 23:14:29 UTC",
+    "model_id": "reflection/beam-1.0-501b-a23b",
+    "model_name": "Reflection: Beam 1.0 501B A23B",
+    "status": "Price Drop",
+    "note": "Blended Price dropped from $0.45 to $0.19 (省 56%)"
+  },
+  {
+    "timestamp": "2026-12-17 23:14:29 UTC",
+    "model_id": "nvidia/nemotron-3-ultra-550b-a55b",
+    "model_name": "NVIDIA: Nemotron 3 Ultra",
+    "status": "Price Drop",
+    "note": "Blended Price dropped from $0.93 to $0.52 (省 43%)"
   }
 ]
