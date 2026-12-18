@@ -5878,5 +5878,89 @@
     "model_name": "NVIDIA: Nemotron 3 Ultra",
     "status": "Price Drop",
     "note": "Blended Price dropped from $0.93 to $0.52 (省 43%)"
+  },
+  {
+    "timestamp": "2026-12-18 23:13:22 UTC",
+    "model_id": "deepseek/deepseek-v4.1-flash-1214",
+    "model_name": "DeepSeek: DeepSeek V4.1 Flash 1214",
+    "status": "Price Drop",
+    "note": "Blended Price dropped from $0.14 to $0.10 (省 31%)"
+  },
+  {
+    "timestamp": "2026-12-18 23:13:22 UTC",
+    "model_id": "deepseek/deepseek-v4.1-flash-1214:batch",
+    "model_name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
+    "status": "Price Drop",
+    "note": "Blended Price dropped from $0.07 to $0.05 (省 35%)"
+  },
+  {
+    "timestamp": "2026-12-18 23:13:22 UTC",
+    "model_id": "amazon/ergo-1.0",
+    "model_name": "Amazon Ergo",
+    "status": "Price Drop",
+    "note": "Blended Price dropped from $1.50 to $1.17 (省 22%)"
+  },
+  {
+    "timestamp": "2026-12-18 23:13:22 UTC",
+    "model_id": "thinkingmachines/inkling-2-mini",
+    "model_name": "Thinking Machines: Inkling 2 Mini",
+    "status": "Price Drop",
+    "note": "Blended Price dropped from $0.13 to $0.04 (省 67%)"
+  },
+  {
+    "timestamp": "2026-12-18 23:13:22 UTC",
+    "model_id": "~deepseek/deepseek-flash-latest",
+    "model_name": "DeepSeek: DeepSeek Flash Latest",
+    "status": "Price Drop",
+    "note": "Blended Price dropped from $0.14 to $0.10 (省 31%)"
+  },
+  {
+    "timestamp": "2026-12-18 23:13:22 UTC",
+    "model_id": "~z-ai/glm-flash-latest",
+    "model_name": "Z.ai: GLM Flash Latest",
+    "status": "Price Drop",
+    "note": "Blended Price dropped from $0.12 to $0.08 (省 33%)"
+  },
+  {
+    "timestamp": "2026-12-18 23:13:22 UTC",
+    "model_id": "z-ai/glm-5.3-flash",
+    "model_name": "Z.ai: GLM 5.3 Flash",
+    "status": "Price Drop",
+    "note": "Blended Price dropped from $0.12 to $0.08 (省 33%)"
+  },
+  {
+    "timestamp": "2026-12-18 23:13:22 UTC",
+    "model_id": "qwen/qwen3.8-27b",
+    "model_name": "Qwen: Qwen3.8 27B",
+    "status": "Price Drop",
+    "note": "Blended Price dropped from $1.09 to $0.37 (省 66%)"
+  },
+  {
+    "timestamp": "2026-12-18 23:13:22 UTC",
+    "model_id": "nvidia/nemotron-3.5-lightning",
+    "model_name": "NVIDIA: Nemotron 3.5 Lightning",
+    "status": "Price Drop",
+    "note": "Blended Price dropped from $0.06 to $0.04 (省 35%)"
+  },
+  {
+    "timestamp": "2026-12-18 23:13:22 UTC",
+    "model_id": "google/gemma-4-26b-a4b-it",
+    "model_name": "Google: Gemma 4 26B A4B ",
+    "status": "Price Drop",
+    "note": "Blended Price dropped from $0.11 to $0.08 (省 26%)"
+  },
+  {
+    "timestamp": "2026-12-18 23:13:22 UTC",
+    "model_id": "qwen/qwen3.5-9b",
+    "model_name": "Qwen: Qwen3.5-9B",
+    "status": "Price Drop",
+    "note": "Blended Price dropped from $0.09 to $0.06 (省 34%)"
+  },
+  {
+    "timestamp": "2026-12-18 23:13:22 UTC",
+    "model_id": "deepseek/deepseek-v3.2",
+    "model_name": "DeepSeek: DeepSeek V3.2",
+    "status": "Price Drop",
+    "note": "Blended Price dropped from $0.32 to $0.29 (省 8%)"
   }
 ]
