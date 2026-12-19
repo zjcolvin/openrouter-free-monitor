@@ -1030,5 +1030,13 @@
     "provider": "google",
     "status": "Moved",
     "note": "仍免費，但已不在主 free 榜"
+  },
+  {
+    "timestamp": "2026-12-19 21:50:53 UTC",
+    "model_id": "prime-intellect/intellect-4:free",
+    "model_name": "Prime Intellect: INTELLECT-4 (free)",
+    "provider": "prime-intellect",
+    "status": "New",
+    "note": "首次出現在免費清單"
   }
 ]
