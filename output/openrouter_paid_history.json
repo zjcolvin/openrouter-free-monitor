@@ -5990,5 +5990,26 @@
     "model_name": "OpenAI: gpt-oss-120b",
     "status": "Price Drop",
     "note": "Blended Price dropped from $0.16 to $0.07 (省 55%)"
+  },
+  {
+    "timestamp": "2026-12-20 22:56:23 UTC",
+    "model_id": "deepseek/deepseek-v4.1-flash-1017",
+    "model_name": "DeepSeek: DeepSeek V4.1 Flash 1017",
+    "status": "Price Drop",
+    "note": "Blended Price dropped from $0.17 to $0.15 (省 16%)"
+  },
+  {
+    "timestamp": "2026-12-20 22:56:23 UTC",
+    "model_id": "qwen/qwen3.6-35b-a3b",
+    "model_name": "Qwen: Qwen3.6 35B A3B",
+    "status": "Price Drop",
+    "note": "Blended Price dropped from $0.31 to $0.29 (省 7%)"
+  },
+  {
+    "timestamp": "2026-12-20 22:56:23 UTC",
+    "model_id": "google/gemma-3-4b-it",
+    "model_name": "Google: Gemma 3 4B",
+    "status": "Price Drop",
+    "note": "Blended Price dropped from $0.06 to $0.04 (省 32%)"
   }
 ]
