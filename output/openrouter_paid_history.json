@@ -6011,5 +6011,47 @@
     "model_name": "Google: Gemma 3 4B",
     "status": "Price Drop",
     "note": "Blended Price dropped from $0.06 to $0.04 (省 32%)"
+  },
+  {
+    "timestamp": "2026-12-22 01:55:28 UTC",
+    "model_id": "deepseek/deepseek-v4.1-flash-1214",
+    "model_name": "DeepSeek: DeepSeek V4.1 Flash 1214",
+    "status": "Price Drop",
+    "note": "Blended Price dropped from $0.18 to $0.14 (省 20%)"
+  },
+  {
+    "timestamp": "2026-12-22 01:55:28 UTC",
+    "model_id": "amazon/ergo-1.0:batch",
+    "model_name": "Amazon Ergo (batch)",
+    "status": "Price Drop",
+    "note": "Blended Price dropped from $0.75 to $0.68 (省 10%)"
+  },
+  {
+    "timestamp": "2026-12-22 01:55:28 UTC",
+    "model_id": "~deepseek/deepseek-flash-latest",
+    "model_name": "DeepSeek: DeepSeek Flash Latest",
+    "status": "Price Drop",
+    "note": "Blended Price dropped from $0.18 to $0.14 (省 20%)"
+  },
+  {
+    "timestamp": "2026-12-22 01:55:28 UTC",
+    "model_id": "qwen/qwen3.8-27b:tee",
+    "model_name": "Qwen: Qwen3.8 27B (TEE)",
+    "status": "Price Drop",
+    "note": "Blended Price dropped from $0.45 to $0.34 (省 23%)"
+  },
+  {
+    "timestamp": "2026-12-22 01:55:28 UTC",
+    "model_id": "cognitivecomputations/dolphin-mistral-24b-venice-edition",
+    "model_name": "Venice: Uncensored",
+    "status": "Price Drop",
+    "note": "Blended Price dropped from $0.38 to $0.19 (省 50%)"
+  },
+  {
+    "timestamp": "2026-12-22 01:55:28 UTC",
+    "model_id": "google/gemma-3-27b-it",
+    "model_name": "Google: Gemma 3 27B",
+    "status": "Price Drop",
+    "note": "Blended Price dropped from $0.17 to $0.10 (省 42%)"
   }
 ]
