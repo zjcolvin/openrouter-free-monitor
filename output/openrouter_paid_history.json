@@ -6095,5 +6095,89 @@
     "model_name": "Google: Gemma 3 4B",
     "status": "Price Drop",
     "note": "Blended Price dropped from $0.06 to $0.04 (省 32%)"
+  },
+  {
+    "timestamp": "2026-12-23 23:53:51 UTC",
+    "model_id": "deepseek/deepseek-v4.1-flash-1214",
+    "model_name": "DeepSeek: DeepSeek V4.1 Flash 1214",
+    "status": "Price Drop",
+    "note": "Blended Price dropped from $0.14 to $0.04 (省 72%)"
+  },
+  {
+    "timestamp": "2026-12-23 23:53:51 UTC",
+    "model_id": "deepseek/deepseek-v4.1-flash-1214:batch",
+    "model_name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
+    "status": "Price Drop",
+    "note": "Blended Price dropped from $0.08 to $0.04 (省 48%)"
+  },
+  {
+    "timestamp": "2026-12-23 23:53:51 UTC",
+    "model_id": "deepseek/deepseek-v4.1-flash-1214:tee",
+    "model_name": "DeepSeek: DeepSeek V4.1 Flash 1214 (TEE)",
+    "status": "Price Drop",
+    "note": "Blended Price dropped from $0.76 to $0.43 (省 43%)"
+  },
+  {
+    "timestamp": "2026-12-23 23:53:51 UTC",
+    "model_id": "~moonshotai/kimi-pro-latest",
+    "model_name": "MoonshotAI: Kimi Pro Latest",
+    "status": "Price Drop",
+    "note": "Blended Price dropped from $2.42 to $2.23 (省 8%)"
+  },
+  {
+    "timestamp": "2026-12-23 23:53:51 UTC",
+    "model_id": "moonshotai/kimi-k3.1-pro",
+    "model_name": "MoonshotAI: Kimi K3.1 Pro",
+    "status": "Price Drop",
+    "note": "Blended Price dropped from $2.42 to $2.23 (省 8%)"
+  },
+  {
+    "timestamp": "2026-12-23 23:53:51 UTC",
+    "model_id": "deepseek/deepseek-v4.1-flash-1017:tee",
+    "model_name": "DeepSeek: DeepSeek V4.1 Flash 1017 (TEE)",
+    "status": "Price Drop",
+    "note": "Blended Price dropped from $0.52 to $0.43 (省 18%)"
+  },
+  {
+    "timestamp": "2026-12-23 23:53:51 UTC",
+    "model_id": "~deepseek/deepseek-flash-latest",
+    "model_name": "DeepSeek: DeepSeek Flash Latest",
+    "status": "Price Drop",
+    "note": "Blended Price dropped from $0.14 to $0.04 (省 72%)"
+  },
+  {
+    "timestamp": "2026-12-23 23:53:51 UTC",
+    "model_id": "~deepseek/deepseek-flash-latest:tee",
+    "model_name": "DeepSeek: DeepSeek Flash Latest (TEE)",
+    "status": "Price Drop",
+    "note": "Blended Price dropped from $0.76 to $0.43 (省 43%)"
+  },
+  {
+    "timestamp": "2026-12-23 23:53:51 UTC",
+    "model_id": "~z-ai/glm-flash-latest",
+    "model_name": "Z.ai: GLM Flash Latest",
+    "status": "Price Drop",
+    "note": "Blended Price dropped from $0.23 to $0.12 (省 49%)"
+  },
+  {
+    "timestamp": "2026-12-23 23:53:51 UTC",
+    "model_id": "z-ai/glm-5.3-flash",
+    "model_name": "Z.ai: GLM 5.3 Flash",
+    "status": "Price Drop",
+    "note": "Blended Price dropped from $0.23 to $0.12 (省 49%)"
+  },
+  {
+    "timestamp": "2026-12-23 23:53:51 UTC",
+    "model_id": "deepseek/deepseek-v4-pro",
+    "model_name": "DeepSeek: DeepSeek V4 Pro 0423",
+    "status": "Price Drop",
+    "note": "Blended Price dropped from $0.88 to $0.85 (省 3%)"
+  },
+  {
+    "timestamp": "2026-12-23 23:53:51 UTC",
+    "model_id": "google/gemma-3-27b-it",
+    "model_name": "Google: Gemma 3 27B",
+    "status": "Price Drop",
+    "note": "Blended Price dropped from $0.17 to $0.10 (省 42%)"
   }
 ]
