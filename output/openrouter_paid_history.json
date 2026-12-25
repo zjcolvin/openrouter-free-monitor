@@ -6200,5 +6200,33 @@
     "model_name": "Meta: Llama 3.1 8B Instruct",
     "status": "Price Drop",
     "note": "Blended Price dropped from $0.06 to $0.03 (省 57%)"
+  },
+  {
+    "timestamp": "2026-12-25 23:36:54 UTC",
+    "model_id": "deepseek/deepseek-v4.1-flash-1017",
+    "model_name": "DeepSeek: DeepSeek V4.1 Flash 1017",
+    "status": "Price Drop",
+    "note": "Blended Price dropped from $0.15 to $0.10 (省 29%)"
+  },
+  {
+    "timestamp": "2026-12-25 23:36:54 UTC",
+    "model_id": "deepseek/deepseek-v4.1-flash",
+    "model_name": "DeepSeek: DeepSeek V4.1 Flash",
+    "status": "Price Drop",
+    "note": "Blended Price dropped from $0.24 to $0.10 (省 60%)"
+  },
+  {
+    "timestamp": "2026-12-25 23:36:54 UTC",
+    "model_id": "google/gemma-4-26b-a4b-it",
+    "model_name": "Google: Gemma 4 26B A4B ",
+    "status": "Price Drop",
+    "note": "Blended Price dropped from $0.10 to $0.08 (省 12%)"
+  },
+  {
+    "timestamp": "2026-12-25 23:36:54 UTC",
+    "model_id": "google/gemma-4-31b-it",
+    "model_name": "Google: Gemma 4 31B",
+    "status": "Price Drop",
+    "note": "Blended Price dropped from $0.25 to $0.10 (省 58%)"
   }
 ]
