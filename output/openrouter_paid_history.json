@@ -6228,5 +6228,33 @@
     "model_name": "Google: Gemma 4 31B",
     "status": "Price Drop",
     "note": "Blended Price dropped from $0.25 to $0.10 (省 58%)"
+  },
+  {
+    "timestamp": "2026-12-26 23:12:55 UTC",
+    "model_id": "amazon/ergo-1.0:batch",
+    "model_name": "Amazon Ergo (batch)",
+    "status": "Price Drop",
+    "note": "Blended Price dropped from $0.73 to $0.71 (省 2%)"
+  },
+  {
+    "timestamp": "2026-12-26 23:12:55 UTC",
+    "model_id": "~moonshotai/kimi-pro-latest:tee",
+    "model_name": "MoonshotAI: Kimi Pro Latest (TEE)",
+    "status": "Price Drop",
+    "note": "Blended Price dropped from $8.00 to $4.00 (省 50%)"
+  },
+  {
+    "timestamp": "2026-12-26 23:12:55 UTC",
+    "model_id": "moonshotai/kimi-k3.1-pro:tee",
+    "model_name": "MoonshotAI: Kimi K3.1 Pro (TEE)",
+    "status": "Price Drop",
+    "note": "Blended Price dropped from $8.00 to $4.00 (省 50%)"
+  },
+  {
+    "timestamp": "2026-12-26 23:12:55 UTC",
+    "model_id": "google/gemma-4-31b-it",
+    "model_name": "Google: Gemma 4 31B",
+    "status": "Price Drop",
+    "note": "Blended Price dropped from $0.10 to $0.06 (省 45%)"
   }
 ]
