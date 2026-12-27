@@ -6256,5 +6256,12 @@
     "model_name": "Google: Gemma 4 31B",
     "status": "Price Drop",
     "note": "Blended Price dropped from $0.10 to $0.06 (省 45%)"
+  },
+  {
+    "timestamp": "2026-12-27 23:22:22 UTC",
+    "model_id": "qwen/qwen3.8-27b",
+    "model_name": "Qwen: Qwen3.8 27B",
+    "status": "Price Drop",
+    "note": "Blended Price dropped from $0.54 to $0.40 (省 25%)"
   }
 ]
