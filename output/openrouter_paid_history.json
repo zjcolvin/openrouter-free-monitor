@@ -6263,5 +6263,26 @@
     "model_name": "Qwen: Qwen3.8 27B",
     "status": "Price Drop",
     "note": "Blended Price dropped from $0.54 to $0.40 (省 25%)"
+  },
+  {
+    "timestamp": "2026-12-29 02:40:50 UTC",
+    "model_id": "deepseek/deepseek-v4.1-flash-1017",
+    "model_name": "DeepSeek: DeepSeek V4.1 Flash 1017",
+    "status": "Price Drop",
+    "note": "Blended Price dropped from $0.15 to $0.10 (省 29%)"
+  },
+  {
+    "timestamp": "2026-12-29 02:40:50 UTC",
+    "model_id": "qwen/qwen3-coder-30b-a3b-instruct",
+    "model_name": "Qwen: Qwen3 Coder 30B A3B Instruct",
+    "status": "Price Drop",
+    "note": "Blended Price dropped from $0.26 to $0.12 (省 53%)"
+  },
+  {
+    "timestamp": "2026-12-29 02:40:50 UTC",
+    "model_id": "qwen/qwen3-235b-a22b-2507",
+    "model_name": "Qwen: Qwen3 235B A22B Instruct 2507",
+    "status": "Price Drop",
+    "note": "Blended Price dropped from $0.30 to $0.21 (省 33%)"
   }
 ]
