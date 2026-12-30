@@ -6284,5 +6284,33 @@
     "model_name": "Qwen: Qwen3 235B A22B Instruct 2507",
     "status": "Price Drop",
     "note": "Blended Price dropped from $0.30 to $0.21 (省 33%)"
+  },
+  {
+    "timestamp": "2026-12-30 00:59:25 UTC",
+    "model_id": "deepseek/deepseek-v4.1-flash-1214",
+    "model_name": "DeepSeek: DeepSeek V4.1 Flash 1214",
+    "status": "Price Drop",
+    "note": "Blended Price dropped from $0.04 to $0.03 (省 34%)"
+  },
+  {
+    "timestamp": "2026-12-30 00:59:25 UTC",
+    "model_id": "minimax/minimax-m3.1-flash",
+    "model_name": "MiniMax: MiniMax M3.1 Flash",
+    "status": "Price Drop",
+    "note": "Blended Price dropped from $0.26 to $0.13 (省 50%)"
+  },
+  {
+    "timestamp": "2026-12-30 00:59:25 UTC",
+    "model_id": "~deepseek/deepseek-flash-latest",
+    "model_name": "DeepSeek: DeepSeek Flash Latest",
+    "status": "Price Drop",
+    "note": "Blended Price dropped from $0.04 to $0.03 (省 34%)"
+  },
+  {
+    "timestamp": "2026-12-30 00:59:25 UTC",
+    "model_id": "z-ai/glm-5.3",
+    "model_name": "Z.ai: GLM 5.3",
+    "status": "Price Drop",
+    "note": "Blended Price dropped from $0.84 to $0.45 (省 47%)"
   }
 ]
