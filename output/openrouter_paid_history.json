@@ -6389,5 +6389,40 @@
     "model_name": "Google: Gemma 4 26B A4B ",
     "status": "Price Drop",
     "note": "Blended Price dropped from $0.09 to $0.05 (省 39%)"
+  },
+  {
+    "timestamp": "2027-01-02 00:58:11 UTC",
+    "model_id": "amazon/ergo-1.0:batch",
+    "model_name": "Amazon Ergo (batch)",
+    "status": "Price Drop",
+    "note": "Blended Price dropped from $0.66 to $0.61 (省 7%)"
+  },
+  {
+    "timestamp": "2027-01-02 00:58:11 UTC",
+    "model_id": "z-ai/glm-5.1",
+    "model_name": "Z.ai: GLM 5.1",
+    "status": "Price Drop",
+    "note": "Blended Price dropped from $3.01 to $1.83 (省 39%)"
+  },
+  {
+    "timestamp": "2027-01-02 00:58:11 UTC",
+    "model_id": "google/gemma-4-26b-a4b-it",
+    "model_name": "Google: Gemma 4 26B A4B ",
+    "status": "Price Drop",
+    "note": "Blended Price dropped from $0.05 to $0.04 (省 28%)"
+  },
+  {
+    "timestamp": "2027-01-02 00:58:11 UTC",
+    "model_id": "qwen/qwen3.5-27b",
+    "model_name": "Qwen: Qwen3.5-27B",
+    "status": "Price Drop",
+    "note": "Blended Price dropped from $0.84 to $0.54 (省 37%)"
+  },
+  {
+    "timestamp": "2027-01-02 00:58:11 UTC",
+    "model_id": "openai/gpt-oss-safeguard-20b",
+    "model_name": "OpenAI: gpt-oss-safeguard-20b",
+    "status": "Price Drop",
+    "note": "Blended Price dropped from $0.22 to $0.10 (省 53%)"
   }
 ]
